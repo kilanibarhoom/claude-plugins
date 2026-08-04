@@ -1,0 +1,16 @@
+{
+  "name": "kilani-tools",
+  "owner": {
+    "name": "Ibrahim Kilani",
+    "url": "https://github.com/kilanibarhoom"
+  },
+  "description": "General skills created + contributed by community members",
+  "plugins": [
+    {
+      "name": "general",
+      "source": "./plugins/general",
+      "description": "Handoff session context",
+      "keywords": ["session-management"]
+    }
+  ]
+}
